@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="site.title">Abrarr Gym | Association Sportive - Votre salle de sport</title>
+    <meta name="description" data-i18n="site.description" content="Abrarr Gym - Association sportive. Découvrez notre salle de sport moderne avec équipements de qualité et coachs expérimentés.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background Layers (Parallax) -->
+    <div class="bg-layer bg-layer-1" data-speed="0.2"></div>
+    <div class="bg-layer bg-layer-2" data-speed="0.1"></div>
+    <div class="bg-layer bg-layer-3" data-speed="0.05"></div>
+    <div class="bg-vignette"></div>
+
+    <!-- Language Selector Modal -->
+    <div class="lang-modal" id="langModal" role="dialog" aria-labelledby="langModalTitle" aria-modal="true">
+        <div class="lang-modal-content">
+            <div class="lang-logo">💪</div>
+            <h2 id="langModalTitle" data-i18n="lang.select">Choisissez votre langue</h2>
+            <p data-i18n="lang.subtitle">Sélectionnez votre langue préférée</p>
+            <div class="lang-buttons">
+                <button class="lang-btn" data-lang="fr" aria-label="Français">
+                    <span class="lang-flag">🇫🇷</span>
+                    <span data-i18n="lang.fr">Français</span>
+                </button>
+                <button class="lang-btn" data-lang="ar" aria-label="العربية">
+                    <span class="lang-flag">🇲🇦</span>
+                    <span data-i18n="lang.ar">العربية</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">💪</span>
+                <span class="logo-text">ABRARR<span class="logo-accent">GYM</span></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#accueil" class="nav-link" data-i18n="nav.home">Accueil</a></li>
+                <li><a href="#programmes" class="nav-link" data-i18n="nav.programs">Programmes</a></li>
+                <li><a href="#horaires" class="nav-link" data-i18n="nav.schedule">Horaires</a></li>
+                <li><a href="#tarifs" class="nav-link" data-i18n="nav.pricing">Tarifs</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+                <li>
+                    <button class="lang-switcher" id="langSwitcher" aria-label="Changer de langue">
+                        <span class="current-lang-flag">🇫🇷</span>
+                        <span class="current-lang-text">FR</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle" data-i18n="hero.subtitle">Association Sportive Abrarr</p>
+            <h1 class="hero-title">
+                <span class="line1" data-i18n="hero.line1">DÉPASSEZ</span>
+                <span class="line2">VOS <span class="highlight" data-i18n="hero.line2">LIMITES</span></span>
+            </h1>
+            <p class="hero-description" data-i18n="hero.description">Rejoignez notre communauté de passionnés et transformez votre corps et votre esprit dans une ambiance motivante et conviviale.</p>
+            <div class="hero-buttons">
+                <a href="#programmes" class="btn btn-primary" data-i18n="hero.cta">Découvrir nos programmes</a>
+                <a href="#tarifs" class="btn btn-outline" data-i18n="hero.cta2">Voir les tarifs</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="160">160</span><span class="stat-suffix">m²</span>
+                    <span class="stat-label" data-i18n="hero.stat.area">Surface Totale</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="3">3</span><span class="stat-suffix">+</span>
+                    <span class="stat-label" data-i18n="hero.stat.programs">Programmes</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="7">7</span><span class="stat-suffix">j/7</span>
+                    <span class="stat-label" data-i18n="hero.stat.open">Ouvert</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span data-i18n="hero.scroll">Défiler</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Programmes Section -->
+    <section id="programmes" class="programmes">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="programs.tag">Nos Programmes</span>
+                <h2 class="section-title" data-i18n="programs.title">Choisissez votre <span class="highlight">Programme</span></h2>
+                <p class="section-subtitle" data-i18n="programs.subtitle">Trois programmes adaptés à vos objectifs et votre emploi du temps</p>
+            </div>
+            <div class="programs-grid reveal-stagger">
+                <!-- Programme 1: Musculation Hommes -->
+                <article class="program-card" data-program="musculation-hommes">
+                    <div class="program-card-inner">
+                        <!-- Face avant (Résumé) -->
+                        <div class="program-card-front">
+                            <div class="program-header">
+                                <div class="program-icon">🏋️‍♂️</div>
+                                <div class="program-badge" data-i18n="programs.men.badge">Hommes</div>
+                            </div>
+                            <h3 class="program-title" data-i18n="programs.men.title">Musculation Hommes</h3>
+                            <p class="program-desc" data-i18n="programs.men.desc">Espace entièrement équipé pour la musculation et le cardio. Machines guidées, charges libres, racks à squat, zone cardio complète.</p>
+                            <div class="flip-hint" data-i18n="programs.flip_hint">Cliquez pour voir les détails →</div>
+                        </div>
+
+                        <!-- Face arrière (Détails) -->
+                        <div class="program-card-back">
+                            <div class="program-back-header">
+                                <div class="program-icon">🏋️‍♂️</div>
+                                <h3 class="program-title" data-i18n="programs.men.title">Musculation Hommes</h3>
+                                <button class="close-flip" aria-label="Fermer" data-i18n="programs.close">✕</button>
+                            </div>
+
+                            <div class="program-schedule">
+                                <h4 data-i18n="programs.men.schedule">Horaires</h4>
+                                <ul class="schedule-list">
+                                    <li>
+                                        <span class="schedule-days" data-i18n="programs.men.days1">Lundi, Mardi, Jeudi, Vendredi</span>
+                                        <span class="schedule-time">08h00 - 23h00</span>
+                                    </li>
+                                    <li class="schedule-special">
+                                        <span class="schedule-days" data-i18n="programs.men.days2">Samedi matin</span>
+                                        <span class="schedule-time">08h00 - 13h00</span>
+                                        <span class="schedule-note" data-i18n="programs.men.note">Non-mixte</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="program-features">
+                                <span class="feature" data-i18n="programs.men.feat1">🏋️ Musculation</span>
+                                <span class="feature" data-i18n="programs.men.feat2">🏃 Cardio</span>
+                                <span class="feature" data-i18n="programs.men.feat3">💪 Renforcement</span>
+                                <span class="feature" data-i18n="programs.men.feat4">🔥 Fitness</span>
+                            </div>
+
+                            <button class="btn btn-primary btn-block program-cta" data-i18n="programs.men.cta" data-target="musculation-hommes">Choisir ce programme</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Programme 2: Musculation Femmes -->
+                <article class="program-card" data-program="musculation-femmes">
+                    <div class="program-card-inner">
+                        <!-- Face avant (Résumé) -->
+                        <div class="program-card-front">
+                            <div class="program-header">
+                                <div class="program-icon">🏋️‍♀️</div>
+                                <div class="program-badge" data-i18n="programs.women.badge">Femmes</div>
+                            </div>
+                            <h3 class="program-title" data-i18n="programs.women.title">Musculation Femmes</h3>
+                            <p class="program-desc" data-i18n="programs.women.desc">Espace réservé avec équipements adaptés. Machines guidées, charges libres, zone cardio, cours collectifs dans une ambiance privée et confortable.</p>
+                            <div class="flip-hint" data-i18n="programs.flip_hint">Cliquez pour voir les détails →</div>
+                        </div>
+
+                        <!-- Face arrière (Détails) -->
+                        <div class="program-card-back">
+                            <div class="program-back-header">
+                                <div class="program-icon">🏋️‍♀️</div>
+                                <h3 class="program-title" data-i18n="programs.women.title">Musculation Femmes</h3>
+                                <button class="close-flip" aria-label="Fermer" data-i18n="programs.close">✕</button>
+                            </div>
+
+                            <div class="program-schedule">
+                                <h4 data-i18n="programs.women.schedule">Horaires</h4>
+                                <ul class="schedule-list">
+                                    <li>
+                                        <span class="schedule-days" data-i18n="programs.women.days1">Mercredi</span>
+                                        <span class="schedule-time">08h00 - 22h00</span>
+                                    </li>
+                                    <li>
+                                        <span class="schedule-days" data-i18n="programs.women.days2">Samedi après-midi</span>
+                                        <span class="schedule-time">14h00 - 22h00</span>
+                                    </li>
+                                    <li>
+                                        <span class="schedule-days" data-i18n="programs.women.days3">Dimanche</span>
+                                        <span class="schedule-time">08h00 - 22h00</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="program-features">
+                                <span class="feature" data-i18n="programs.women.feat1">🏋️ Musculation</span>
+                                <span class="feature" data-i18n="programs.women.feat2">🏃 Cardio</span>
+                                <span class="feature" data-i18n="programs.women.feat3">💪 Renforcement</span>
+                                <span class="feature" data-i18n="programs.women.feat4">🧘 Cours collectifs</span>
+                            </div>
+
+                            <button class="btn btn-primary btn-block program-cta" data-i18n="programs.women.cta" data-target="musculation-femmes">Choisir ce programme</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Programme 3: Sports de Combat -->
+                <article class="program-card featured" data-program="sports-combat">
+                    <div class="program-card-inner">
+                        <!-- Face avant (Résumé) -->
+                        <div class="program-card-front">
+                            <div class="program-header">
+                                <div class="program-icon">🥊</div>
+                                <div class="program-badge featured-badge" data-i18n="programs.combat.badge">Full Contact & Karaté</div>
+                            </div>
+                            <h3 class="program-title" data-i18n="programs.combat.title">Sports de Combat</h3>
+                            <p class="program-desc" data-i18n="programs.combat.desc">Espace dédié pour la pratique du Full Contact et du Karaté. Encadrement par des instructeurs certifiés, matériel complet (sacs, gants, protections, ring).</p>
+                            <div class="flip-hint" data-i18n="programs.flip_hint">Cliquez pour voir les détails →</div>
+                        </div>
+
+                        <!-- Face arrière (Détails) -->
+                        <div class="program-card-back">
+                            <div class="program-back-header">
+                                <div class="program-icon">🥊</div>
+                                <h3 class="program-title" data-i18n="programs.combat.title">Sports de Combat</h3>
+                                <button class="close-flip" aria-label="Fermer" data-i18n="programs.close">✕</button>
+                            </div>
+
+                            <div class="program-schedule">
+                                <h4 data-i18n="programs.combat.schedule">Horaires</h4>
+                                <div class="combat-schedule">
+                                    <div class="combat-discipline">
+                                        <h5 data-i18n="programs.combat.karate">🥋 Karaté</h5>
+                                        <ul class="schedule-list">
+                                            <li>
+                                                <span class="schedule-days" data-i18n="programs.combat.karate.days">Lundi, Mardi, Jeudi</span>
+                                                <span class="schedule-time">19h00 - 20h00</span>
+                                                <span class="schedule-note" data-i18n="programs.combat.karate.juniors">Juniors (5-14 ans)</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="combat-discipline">
+                                        <h5 data-i18n="programs.combat.fullcontact">🥊 Full Contact</h5>
+                                        <ul class="schedule-list">
+                                            <li>
+                                                <span class="schedule-days" data-i18n="programs.combat.fullcontact.days">Lundi, Mardi, Jeudi</span>
+                                                <span class="schedule-time">20h00 - 21h00</span>
+                                                <span class="schedule-note" data-i18n="programs.combat.fullcontact.juniors">Juniors (5-14 ans)</span>
+                                            </li>
+                                            <li>
+                                                <span class="schedule-days" data-i18n="programs.combat.fullcontact.days">Lundi, Mardi, Jeudi</span>
+                                                <span class="schedule-time">21h00 - 22h30</span>
+                                                <span class="schedule-note" data-i18n="programs.combat.fullcontact.seniors">Séniors (15+ ans)</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="program-features">
+                                <span class="feature" data-i18n="programs.combat.feat1">🥋 Karaté</span>
+                                <span class="feature" data-i18n="programs.combat.feat2">🥊 Full Contact</span>
+                                <span class="feature" data-i18n="programs.combat.feat3">🥊 Kick-Boxing</span>
+                                <span class="feature" data-i18n="programs.combat.feat4">🔥 Préparation physique</span>
+                            </div>
+
+                            <button class="btn btn-primary btn-block program-cta" data-i18n="programs.combat.cta" data-target="sports-combat">Choisir ce programme</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horaires Section (Résumé global) -->
+    <section id="horaires" class="horaires">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="schedule.tag">🕐 Horaires Globaux</span>
+                <h2 class="section-title" data-i18n="schedule.title">Récapitulatif des <span class="highlight">Horaires</span></h2>
+            </div>
+            <div class="schedule-summary reveal-stagger">
+                <div class="schedule-column reveal">
+                    <h3 data-i18n="schedule.men">🏋️‍♂️ Musculation Hommes</h3>
+                    <ul>
+                        <li><span>Lun, Mar, Jeu, Ven</span> <span>08h00 - 23h00</span></li>
+                        <li class="special"><span>Samedi matin</span> <span>08h00 - 13h00</span></li>
+                    </ul>
+                </div>
+                <div class="schedule-column reveal">
+                    <h3 data-i18n="schedule.women">🏋️‍♀️ Musculation Femmes</h3>
+                    <ul>
+                        <li><span>Mercredi</span> <span>08h00 - 22h00</span></li>
+                        <li><span>Samedi après-midi</span> <span>14h00 - 22h00</span></li>
+                        <li><span>Dimanche</span> <span>08h00 - 22h00</span></li>
+                    </ul>
+                </div>
+                <div class="schedule-column reveal">
+                    <h3 data-i18n="schedule.combat">🥊 Sports de Combat</h3>
+                    <ul>
+                        <li><span>Karaté Juniors</span> <span>Lun, Mar, Jeu 19h-20h</span></li>
+                        <li><span>Full Contact Juniors</span> <span>Lun, Mar, Jeu 20h-21h</span></li>
+                        <li><span>Full Contact Séniors</span> <span>Lun, Mar, Jeu 21h-22h30</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="equipements-cta" style="margin-top: 2rem;">
+                <p data-i18n="schedule.note">⚠️ La salle n'est <strong>pas mixte</strong> : horaires séparés hommes/femmes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarifs Section -->
+    <section id="tarifs" class="tarifs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="pricing.tag">💳 NOS ABONNEMENTS</span>
+                <h2 class="section-title" data-i18n="pricing.title">Nos <span class="highlight">Tarifs</span></h2>
+            </div>
+
+            <!-- Musculation Hommes -->
+            <div class="pricing-category">
+                <h3 class="category-title" data-i18n="pricing.men.title">🏋️‍♂️ Musculation Hommes</h3>
+                <div class="tarifs-grid reveal-stagger">
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.1m">1 Mois</h3>
+                            <p data-i18n="pricing.men.1m">Idéal pour essayer</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">200</span>
+                            <span class="period" data-i18n="pricing.period.month">/mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat2">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat3">Horaires 08:00 - 23:00</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.3m">3 Mois</h3>
+                            <p data-i18n="pricing.men.3m">Meilleur rapport qualité/prix</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">450</span>
+                            <span class="period" data-i18n="pricing.period.3months">/3 mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat2">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat3">Horaires 08:00 - 23:00</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.save">Économie de 150 DH</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.6m">6 Mois</h3>
+                            <p data-i18n="pricing.men.6m">Engagement avantageux</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">800</span>
+                            <span class="period" data-i18n="pricing.period.6months">/6 mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat2">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat3">Horaires 08:00 - 23:00</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.save">Économie de 400 DH</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card featured">
+                        <div class="tarif-badge" data-i18n="pricing.badge">⭐ Offre avantageuse</div>
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.12m">12 Mois</h3>
+                            <p data-i18n="pricing.men.12m">12 mois pour seulement 1 350 DH</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">1 350</span>
+                            <span class="period" data-i18n="pricing.period.year">/an</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat2">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.men.feat3">Horaires 08:00 - 23:00</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.save">Économie de 1 050 DH</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.best">Meilleur tarif garanti</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Musculation Femmes -->
+            <div class="pricing-category">
+                <h3 class="category-title" data-i18n="pricing.women.title">🏋️‍♀️ Musculation Femmes</h3>
+                <div class="tarifs-grid reveal-stagger">
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.1m">1 Mois</h3>
+                            <p data-i18n="pricing.women.1m">Idéal pour essayer</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">150</span>
+                            <span class="period" data-i18n="pricing.period.month">/mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat2">Cours collectifs inclus</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat3">Vestiaires & douches</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.3m">3 Mois</h3>
+                            <p data-i18n="pricing.women.3m">Meilleur rapport qualité/prix</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">400</span>
+                            <span class="period" data-i18n="pricing.period.3months">/3 mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat2">Cours collectifs inclus</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat3">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.save">Économie de 50 DH</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.6m">6 Mois</h3>
+                            <p data-i18n="pricing.women.6m">Engagement avantageux</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">800</span>
+                            <span class="period" data-i18n="pricing.period.6months">/6 mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat2">Cours collectifs inclus</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat3">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.save">Économie de 100 DH</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card featured">
+                        <div class="tarif-badge" data-i18n="pricing.badge">⭐ Offre avantageuse</div>
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.period.12m">12 Mois</h3>
+                            <p data-i18n="pricing.women.12m">12 mois pour seulement 1 250 DH</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">1 250</span>
+                            <span class="period" data-i18n="pricing.period.year">/an</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat">Accès Fitness & Musculation</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat2">Cours collectifs inclus</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.women.feat3">Vestiaires & douches</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.save">Économie de 550 DH</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.best">Meilleur tarif garanti</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sports de Combat -->
+            <div class="pricing-category">
+                <h3 class="category-title" data-i18n="pricing.combat.title">🥊 Sports de Combat (Full Contact & Karaté)</h3>
+                <div class="tarifs-grid combat-pricing reveal-stagger">
+                    <div class="tarif-card">
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.combat.juniors">Juniors (5-14 ans)</h3>
+                            <p data-i18n="pricing.combat.juniors.desc">Karaté - 3 séances/semaine</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">100</span>
+                            <span class="period" data-i18n="pricing.period.month">/mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat1">3 séances Karaté/semaine</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat2">Encadrement certifié</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat3">Matériel fourni</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat4">Accès vestiaires</span></li>
+                        </ul>
+                    </div>
+                    <div class="tarif-card featured">
+                        <div class="tarif-badge" data-i18n="pricing.badge">⭐ Populaire</div>
+                        <div class="tarif-header">
+                            <h3 data-i18n="pricing.combat.seniors">Séniors (15+ ans)</h3>
+                            <p data-i18n="pricing.combat.seniors.desc">Full Contact & Karaté - 3 séances/semaine</p>
+                        </div>
+                        <div class="tarif-price">
+                            <span class="currency">DH</span>
+                            <span class="amount">130</span>
+                            <span class="period" data-i18n="pricing.period.month">/mois</span>
+                        </div>
+                        <ul class="tarif-features">
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat1">3 séances/semaine</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat2">Encadrement certifié</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat3">Matériel fourni</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat4">Accès vestiaires</span></li>
+                            <li><span class="check">✓</span> <span data-i18n="pricing.combat.feat5">Préparation physique incluse</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Assurance Info -->
+            <div class="insurance-notice">
+                <div class="insurance-icon">🛡️</div>
+                <div class="insurance-content">
+                    <h4 data-i18n="pricing.insurance.title">Assurance Obligatoire</h4>
+                    <p data-i18n="pricing.insurance.desc">Tous les abonnements sont soumis à une <strong>assurance obligatoire de 100 DH par an</strong>, à régler lors de la première inscription et renouvelable chaque année.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="cta.tag">Prêt à commencer ?</span>
+                <h2 class="section-title" data-i18n="cta.title">Rejoignez-nous <span class="highlight">Aujourd'hui</span></h2>
+                <p class="section-subtitle" data-i18n="cta.subtitle">Choisissez votre programme et contactez-nous pour votre inscription</p>
+            </div>
+            <div class="cta-grid reveal-stagger">
+                <div class="cta-card reveal">
+                    <div class="cta-icon">📱</div>
+                    <h3 data-i18n="cta.instagram.title">Contactez-nous sur Instagram</h3>
+                    <p data-i18n="cta.instagram.desc">Réponse rapide, photos de la salle, actualités et inscriptions directes.</p>
+                    <a href="https://www.instagram.com/abrarr_gym/" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="cta.instagram.btn">
+                        📷 @abrarr_gym
+                    </a>
+                </div>
+                <div class="cta-card reveal">
+                    <div class="cta-icon">📍</div>
+                    <h3 data-i18n="cta.maps.title">Venez nous voir</h3>
+                    <p data-i18n="cta.maps.desc">Abrarr Gym - Association Sportive. Ouvert 7j/7 de 08h00 à 23h00.</p>
+                    <a href="https://maps.google.com/?q=33.560406%2C-7.520958" target="_blank" rel="noopener" class="btn btn-outline" data-i18n="cta.maps.btn">
+                        Voir sur Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">💪</span>
+                        <span class="logo-text">ABRARR<span class="logo-accent">GYM</span></span>
+                    </a>
+                    <p>جمعية أبرار للرياضات<br>Association Sportive Abrarr</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.quick">Liens rapides</h4>
+                    <ul>
+                        <li><a href="#accueil" data-i18n="nav.home">Accueil</a></li>
+                        <li><a href="#programmes" data-i18n="nav.programs">Programmes</a></li>
+                        <li><a href="#horaires" data-i18n="nav.schedule">Horaires</a></li>
+                        <li><a href="#tarifs" data-i18n="nav.pricing">Tarifs</a></li>
+                        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.programs">Programmes</h4>
+                    <ul>
+                        <li><a href="#programmes" data-i18n="footer.men">Musculation Hommes</a></li>
+                        <li><a href="#programmes" data-i18n="footer.women">Musculation Femmes</a></li>
+                        <li><a href="#programmes" data-i18n="footer.combat">Sports de Combat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.info">Informations</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.about">À propos</a></li>
+                        <li><a href="#" data-i18n="footer.rules">Règlement intérieur</a></li>
+                        <li><a href="#" data-i18n="footer.privacy">Politique de confidentialité</a></li>
+                        <li><a href="#" data-i18n="footer.legal">Mentions légales</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Abrarr Gym - Association Sportive Abrarr. <span data-i18n="footer.rights">Tous droits réservés.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
